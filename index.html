@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Complaint Portal</title>
+  <meta charset="UTF-8">
+  <link rel="icon" href="./Assets/logo for website.png">
+  <link rel="stylesheet" type="text/css" href="styles.css">
+  <script src="script.js"></script>
+</head>
+
+
+<body>
+  <header>
+    <div class="logos">
+      <div>
+        <img class="student_complaint_logo" src="./Assets/logo for website.png"/>
+        <h1>Student Complaint Portal</h1>
+      </div>
+      
+      <img class="sharda_logo" src="./Assets/college_logo.png" alt="logo of Sharda university" />
+    </div>
+    
+    
+    <hr class="h_line">
+    <nav>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="#">View Complaints</a></li>
+        <li><a href="./Contact Us/index.html">Contact</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="sidebar">
+      <h2>Complaint Topics</h2>
+      <ul>
+        <li><a href="#" onclick="openComplaintForm('Classroom')">Classroom</a></li>
+        <li><a href="#" onclick="openComplaintForm('Washroom')">Washroom</a></li>
+        <li><a href="#" onclick="openComplaintForm('Faculty')">Faculty</a></li>
+        <li><a href='#' onclick="openComplaintForm('Water_System')">Water System</a></li>
+        <li><a href="#" onclick="openComplaintForm('Bullying_or_Ragging')">Bullying or Ragging</a></li>
+        <li><a href="#" onclick="openComplaintForm('Others')">Others</a></li>
+      </ul>
+    </section>
+
+    
+    <section class="complaint-form" >
+
+      
+
+      <!-- For Classroom -->
+      <div id="complaintFormClassroom" class="complaint-form-content">
+        <h2>Classroom Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.:</label>
+          <input type="number" id="sysid" name="System Id"  required>
+
+         
+
+          <label for="room">Room No.:</label>
+          <input type="text" id="room" name="Room" required>
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Description"></textarea>
+
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+          
+        </form>
+      </div>
+
+      <!-- For Washroom -->
+      <div id="complaintFormWashroom" class="complaint-form-content">
+        <h2>Washroom Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.:</label>
+          <input type="text" id="sysid" name="System Id"  required>
+
+
+          <label for="washroom">Washroom No.:</label>
+          <input type="text" id="room" name="Washroom_No." required>
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Description"></textarea>
+          
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+        </form>
+      </div>
+
+      <!-- Faculty -->
+      <div id="complaintFormFaculty" class="complaint-form-content">
+        <h2 class="form_heading">Faculty Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          <label for="name">Your Name: </label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.: </label>
+          <input type="text" id="sysid" name="System Id"  required>
+
+          <label for="faculty_name">Faculty Name: </label>
+          <input type="text" id="fac_name" name="faculty_name" required>
+
+          <label for="course">Course: </label>
+          <input type="text" id="course" name="course" placeholder="For ex - B.Tech CSE" required>
+
+          <label for="subject">Subject: </label>
+          <input type="text" id="subject" name="course" placeholder="subject they teaches" required>
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Description"></textarea>
+
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+          
+        </form>
+      </div>
+
+      <!-- Water System -->
+      <div id="complaintFormWater_System" class="complaint-form-content">
+        <h2 class="form_heading">Water System Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.:</label>
+          <input type="text" id="sysid" name="System Id"  required>
+
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Description"></textarea>
+
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+          
+        </form>
+      </div>
+
+      <!-- Bullying or Ragging -->
+      <div id="complaintFormBullying_or_Ragging" class="complaint-form-content">
+        <h2 class="form_heading">Bullying or Ragging Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.:</label>
+          <input type="text" id="sysid" name="System Id"  required>
+
+          <label for="location">Location:</label>
+          <textarea id="location" name="location" required placeholder="Specify Place and Time" ></textarea>
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Describe What Happened..."></textarea>
+
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+        </form>
+      </div>
+
+      <!-- Others -->
+      <div id="complaintFormOthers" class="complaint-form-content">
+        <h2 class="form_heading">Others Complaint Form</h2>
+        <form action="https://formsubmit.co/9d83d6912d9af282acb2b12b3ee026a1" method="POST">
+          <label for="name">Your Name:</label>
+          <input type="text" id="name" name="Name" required>
+
+          <label for="sysid">Your Roll no.:</label>
+          <input type="text" id="sysid" name="System Id"  required>
+
+          <label for="complaint">Complaint:</label>
+          <textarea id="complaint" name="Complaint" required placeholder="Description"></textarea>
+          <div class="submit_reset">
+            <input type="reset" value="Reset">
+            <input type="submit" value="Submit Complaint">
+          </div>
+          
+        </form>
+      </div>
+    </section>
+  </div>
+  
+
+  <footer>
+    <p>&copy; 2024 Student Complaint Portal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
